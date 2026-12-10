@@ -1,0 +1,4 @@
+comparison,ARI
+complete_case_vs_median_imputed,0.5555501062722105
+with_waist_vs_without_waist,0.017587322070470503
+vs_outlier_removed,0.9397100736622519

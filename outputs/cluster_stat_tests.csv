@@ -1,0 +1,17 @@
+variable,test,stat,p,role
+HbA1c,Kruskal-Wallis,11.276193082814068,0.000785073832312033,clustering_feature
+SBP,Kruskal-Wallis,40.329580883772245,2.1453596518777673e-10,clustering_feature
+DBP,Kruskal-Wallis,3.396293927043696,0.06534307676433834,clustering_feature
+BMI,Kruskal-Wallis,380.5766465493405,9.320012126535716e-85,clustering_feature
+Waist,Kruskal-Wallis,388.92813044423883,1.4165286826648395e-86,clustering_feature
+TotalChol,Kruskal-Wallis,0.5537430274059063,0.45679231561849887,clustering_feature
+HDL,Kruskal-Wallis,50.72972847722759,1.0600175469819832e-12,clustering_feature
+Age,Kruskal-Wallis,47.18747668152164,6.45113081587648e-12,external
+SleepHours,Kruskal-Wallis,0.39808426916646855,0.5280802820511135,external
+IncomeRatio,Kruskal-Wallis,0.004068272907765506,0.9491430033750758,external
+SedentaryMin,Kruskal-Wallis,11.812598316347387,0.000588312721606966,external
+WeeklyVigorousRecMin,Kruskal-Wallis,11.882933688846656,0.0005665063925812748,external
+Sex,chi-square,0.10893811391994528,0.74135633161004,external
+OnRxMeds,chi-square,2.3208012547503603,0.31336061489106926,external
+SMQ020,chi-square,1.9270329215486486,0.38154882271867296,external
+AnyVigorousRec,chi-square,0.21910455745765792,0.639723049233403,external
